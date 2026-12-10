@@ -19,6 +19,7 @@ from gro.handlers.query_planner_optimizer import QueryPlannerOptimizer
 from gro.handlers.graph_query_v1 import GraphQueryV1
 from gro.handlers.natural_language_query import NaturalLanguageQuery
 from gro.handlers.cypher_query import CypherQuery
+from gro.handlers.ping import Ping
 
 __all__ = [
     "QueryParser",
@@ -36,6 +37,7 @@ __all__ = [
     "GraphQueryV1",
     "NaturalLanguageQuery",
     "CypherQuery",
+    "Ping",
     "get_handler",
     "list_handlers",
 ]
@@ -56,6 +58,7 @@ HANDLERS = {
     "graph_query_v1": GraphQueryV1,
     "natural_language_query": NaturalLanguageQuery,
     "cypher_query": CypherQuery,
+    "ping": Ping,
 }
 
 
